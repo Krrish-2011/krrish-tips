@@ -924,11 +924,22 @@
         "tip": "git checkout master@{yesterday}",
         "category": "Basic Operations"
     },
+    
     {
         "title": "Push the current branch to the same name on the remote repository",
         "tip": "git push origin HEAD",
+        "prerequisites": [
+            "Run the command inside an initialized Git repository.",
+            "Check the current branch using git branch --show-current.",
+            "Make sure the current branch has at least one commit.",
+            "Configure a remote named origin using git remote add origin <repository-url> if it is missing.",
+            "Commit any staged changes before pushing; git push does not push uncommitted changes.",
+            "Make sure you have permission to push to the remote repository."
+        ],
         "category": "Basic Operations"
     },
+
+        
     {
         "title": "Push a new local branch to remote repository and track",
         "tip": "git push -u origin <branch_name>",
