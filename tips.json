@@ -1105,6 +1105,13 @@
         "category": "Stashing"
     },
     {
+        "title": "Demonstrate git stash push failure",
+        "tip": "git stash push --invalid-option",
+        "category": "Stashing",
+        "example": "git stash push --invalid-option",
+        "expected_result": "The command fails because --invalid-option is not supported."
+    },
+    {
         "title": "Show a diffstat summary of a stash",
         "tip": "git stash show --stat <stash@{n}>",
         "alternatives": [

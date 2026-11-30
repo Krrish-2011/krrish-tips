@@ -200,6 +200,7 @@ P.S: All these commands are tested on `git version 2.7.4 (Apple Git-66)`.
   * [Delete all stored stashes](#delete-all-stored-stashes)
   * [Stash only unstaged changes](#stash-only-unstaged-changes)
   * [Stash specific files](#stash-specific-files)
+  * [Demonstrate git stash push failure](#demonstrate-git-stash-push-failure)
   * [Show a diffstat summary of a stash](#show-a-diffstat-summary-of-a-stash)
 * [Submodules and Subtrees](#submodules-and-subtrees)
   * [Update all the submodules](#update-all-the-submodules)
@@ -1360,6 +1361,11 @@ git stash push --keep-index
 ### Stash specific files
 ```sh
 git stash push -m '<message>' <file1> <file2>
+```
+
+### Demonstrate git stash push failure
+```sh
+git stash push --invalid-option
 ```
 
 ### Show a diffstat summary of a stash
