@@ -259,6 +259,11 @@ git branch -dr <remote/branch>
 git push origin :refs/tags/<tag-name>
 ```
 
+**Exercise:**
+- **Predict:** Predict which remote and local refs change, and whether the index or working tree changes.
+- **Expected result:** The named tag is deleted from the remote. The local tag, branches, commits, index and working tree remain unchanged.
+- **Explanation:** The leading colon in git push origin :refs/tags/<tag-name> sends an empty source ref to the remote tag ref, deleting that remote tag.
+
 ### Undo local changes with the content in index(staging)
 ```sh
 git checkout -- <file_name>

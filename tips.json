@@ -127,11 +127,19 @@
         "tip": "git tag -d <tag-name>",
         "category": "Tagging"
     },
+    
+        
     {
         "title": "Delete remote tag",
         "tip": "git push origin :refs/tags/<tag-name>",
+        "exercise": {
+            "prediction": "Predict which remote and local refs change, and whether the index or working tree changes.",
+            "expected_result": "The named tag is deleted from the remote. The local tag, branches, commits, index and working tree remain unchanged.",
+            "explanation": "The leading colon in git push origin :refs/tags/<tag-name> sends an empty source ref to the remote tag ref, deleting that remote tag."
+        },
         "category": "Basic Operations"
     },
+
     {
         "title": "Undo local changes with the content in index(staging)",
         "tip": "git checkout -- <file_name>",
